@@ -1,0 +1,15 @@
+﻿{
+    "generatedAt":  "2026-12-15T00:20:44.7087174Z",
+    "zoom":  16,
+    "minLat":  33.5,
+    "minLon":  130.42,
+    "maxLat":  33.59,
+    "maxLon":  130.53,
+    "xMin":  56510,
+    "xMax":  56530,
+    "yMin":  26269,
+    "yMax":  26289,
+    "tileCount":  441,
+    "downloadedNow":  441,
+    "attribution":  "(c) OpenStreetMap contributors"
+}

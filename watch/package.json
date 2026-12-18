@@ -1,0 +1,14 @@
+{
+  "name": "bip6-gps-logger",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Zepp OS Mini Program GPS logger for Amazfit Bip 6 (skeleton, not yet verified on a real device).",
+  "scripts": {
+    "dev": "zeus dev",
+    "build": "zeus build",
+    "preview": "zeus preview"
+  },
+  "devDependencies": {
+    "@zeppos/device-types": "^3.0.0"
+  }
+}
